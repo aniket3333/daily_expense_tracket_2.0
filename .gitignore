@@ -1,0 +1,75 @@
+﻿## =========================
+## .NET / ASP.NET Core
+## =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dotnet tools
+.dotnet/
+.project
+.settings/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Publish output
+publish/
+wwwroot/lib/
+
+# App secrets & config
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Environment variables
+.env
+.env.*
+
+# Test results
+TestResults/
+coverage/
+*.trx
+
+# Logs
+logs/
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# Azure / IIS
+.azure/
+iisexpress/
+aspnetcore-*.json
+
+# Node (if Angular/React used)
+node_modules/
+dist/
+
+# Others
+*.cache
+*.tmp
+*.temp

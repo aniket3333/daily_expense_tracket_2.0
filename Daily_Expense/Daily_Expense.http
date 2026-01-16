@@ -1,0 +1,6 @@
+@Daily_Expense_HostAddress = http://localhost:5268
+
+GET {{Daily_Expense_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
